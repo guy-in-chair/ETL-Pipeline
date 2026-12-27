@@ -1,0 +1,54 @@
+Test scenarios:
+
+AccountNumber,Names,LoanId,DueDate,PaymentAmount,ApplicationId,OpenDate,TemplateId,LoanDescription,MethodOfContact,Mobile,Email,TextOptStatus
+10024001,John Smith|Jane Smith,L001,2026-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000001,john@example.com,1
+10024002,John Smith|Jane Smith,L002,2026-02-29,6500.00,APP50002,2026-08-01,1,Auto Loan,Text,9000000002,john2@example.com,1
+10024003,John Smith|Jane Smith,L003,2026-13-15,6500.00,APP50003,2026-08-01,1,Auto Loan,Text,9000000003,john3@example.com,1
+10024004,John Smith|Jane Smith,L004,2026-08-32,6500.00,APP50004,2026-08-01,1,Auto Loan,Text,9000000004,john4@example.com,1
+10024005,John Smith|Jane Smith,L005,2026/08/15,6500.00,APP50005,2026-08-01,1,Auto Loan,Text,9000000005,john5@example.com,1
+10024006,John Smith|Jane Smith,L006,,6500.00,APP50006,2026-08-01,1,Auto Loan,Text,9000000006,john6@example.com,1
+10024007,John Smith|Jane Smith,L007,2026-08-15,6500.00,APP50007,2025-02-29,1,Auto Loan,Text,9000000007,john7@example.com,1
+10024008,John Smith|Jane Smith,L008,2026-08-15,6500.00,APP50008,2026-13-01,1,Auto Loan,Text,9000000008,john8@example.com,1
+10024009,John Smith|Jane Smith,L009,2026-08-15,6500.00,APP50009,2026-04-31,1,Auto Loan,Text,9000000009,john9@example.com,1
+10024010,John Smith|Jane Smith,L010,2026-08-15,6500.00,APP50010,,1,Auto Loan,Text,9000000010,john10@example.com,1
+10024011,John Smith|Jane Smith,L011,2024-02-29,6500.00,APP50011,2024-02-29,1,Auto Loan,Text,9000000011,john11@example.com,1
+10024012,John Smith|Jane Smith,L012,2026-03-05,6500.00,APP50012,2026-03-05,1,Auto Loan,Text,9000000012,john12@example.com,1
+10024013,John Smith|Jane Smith,L013,2026-08-15 10:30:00,6500.00,APP50013,2026-08-01,1,Auto Loan,Text,9000000013,john13@example.com,1
+10024014,John Smith|Jane Smith,L014,2026-08-15,6500.00,APP50014,2026-08-01 10:30:00,1,Auto Loan,Text,9000000014,john14@example.com,1
+
+AccountNumber,Names,LoanId,DueDate,PaymentAmount,ApplicationId,OpenDate,TemplateId,LoanDescription,MethodOfContact,Mobile,Email,TextOptStatus
+10024000,John Smith|Jane Smith,,InvalidDate-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000000,aarav.menon.0@example.com,1
+10024000,John Smith,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000,John Smith | Jane Smith,,InvalidDate-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000000,aarav.menon.0@example.com,1
+10024000,John Smith|,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000,|Jane Smith,,InvalidDate-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000000,aarav.menon.0@example.com,1
+10024000,|,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000,,,InvalidDate-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000000,aarav.menon.0@example.com,1
+10024000, ,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000,  ,,InvalidDate-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000000,aarav.menon.0@example.com,1
+10024000,\t,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000,pd.na,,InvalidDate-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000000,aarav.menon.0@example.com,1
+10024000,John|Jane|Robert,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000, John Smith | Jane Smith ,,InvalidDate-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000000,aarav.menon.0@example.com,1
+10024000,John Smith||Jane Smith,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000,ohn Smith | | Jane Smith,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000,12345|67890,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000,,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024000,John Smith/Jane Smith,,2026-08-23,7875.00,APP50001,Invalid Date,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+
+
+AccountNumber,Names,LoanId,DueDate,PaymentAmount,ApplicationId,OpenDate,TemplateId,LoanDescription,MethodOfContact,Mobile,Email,TextOptStatus
+10024001,John Smith|Jane Smith,L001,2026-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000001,john@example.com,1
+10024002,John Smith|Jane Smith,L002,2026-02-29,6500.00,APP50002,2026-08-01,1,Auto Loan,Text,9000000002,john2@example.com,1
+10024003,John Smith|Jane Smith,L003,2026-13-15,6500.00,APP50003,2026-08-01,1,Auto Loan,Text,9000000003,john3@example.com,1
+10024004,John Smith|Jane Smith,L004,2026-08-32,6500.00,APP50004,2026-08-01,1,Auto Loan,Text,9000000004,john4@example.com,1
+10024005,John Smith|Jane Smith,L005,2026/08/15,6500.00,APP50005,2026-08-01,1,Auto Loan,Text,9000000005,john5@example.com,1
+10024006,John Smith|Jane Smith,L006,,6500.00,APP50006,2026-08-01,1,Auto Loan,Text,9000000006,john6@example.com,1
+10024007,John Smith|Jane Smith,L007,2026-08-15,6500.00,APP50007,2025-02-29,1,Auto Loan,Text,9000000007,john7@example.com,1
+10024008,John Smith|Jane Smith,L008,2026-08-15,6500.00,APP50008,2026-13-01,1,Auto Loan,Text,9000000008,john8@example.com,1
+10024009,John Smith|Jane Smith,L009,2026-08-15,6500.00,APP50009,2026-04-31,1,Auto Loan,Text,9000000009,john9@example.com,1
+10024010,John Smith|Jane Smith,L010,2026-08-15,6500.00,APP50010,,1,Auto Loan,Text,9000000010,john10@example.com,1
+10024011,John Smith|Jane Smith,L011,2024-02-29,6500.00,APP50011,2024-02-29,1,Auto Loan,Text,9000000011,john11@example.com,1
+10024012,John Smith|Jane Smith,L012,2026-03-05,6500.00,APP50012,2026-03-05,1,Auto Loan,Text,9000000012,john12@example.com,1
+10024013,John Smith|Jane Smith,L013,2026-08-15 10:30:00,6500.00,APP50013,2026-08-01,1,Auto Loan,Text,9000000013,john13@example.com,1
+10024014,John Smith|Jane Smith,L014,2026-08-15,6500.00,APP50014,2026-08-01 10:30:00,1,Auto Loan,Text,9000000014,john14@example.com,1

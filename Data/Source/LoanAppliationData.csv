@@ -1,0 +1,106 @@
+AccountNumber,Names,LoanId,DueDate,PaymentAmount,ApplicationId,OpenDate,TemplateId,LoanDescription,MethodOfContact,Mobile,Email,TextOptStatus
+10024000,,,2026-08-15,6500.00,APP50001,2026-08-01,1,Auto Loan,Text,9000000000,aarav.menon.0@example.com,1
+10024000,| Maya Naik,,2026-08-23,7875.00,APP50001,2026-08-04,2,Personal Loan,Email,9000013721,maya.naik.1@example.com,1
+10024001, |Rohan Pillai,LN10003,,9250.00,APP50003,2026-08-07,3,Home Improvement Loan,Phone,9000027442,rohan.pillai.2@example.com,0
+10024001,Neha Kulkarni|,LN10003,invalid_date,10625.00,APP50003,2026-08-10,1,Education Loan,Email,9000041163,neha.kulkarni.3@example.com,2
+10024002,Ishaan Bhat|Kavya Shetty,LN10005,2026-099-16,12000.00,APP50005,2026-08-13,2,Recreational Vehicle Loan,Text,9000054884,ishaan.bhat.4@example.com,1
+10024002,Priya George,LN10006,2026-09-24,13375.00,APP50006,2026-08-16,4,Auto Loan,Email,9000068605,,1
+10024003,Kunal Patel,LN10007,2026-10-02,14750..00,APP50007,2026-08-19,,Personal Loan,Phone,,kunal.patel.6@example.com,
+10024003,Ananya Mathew,LN10008,2026-09-05,16125.00,APP50008,2026-08-22,2,Home Improvement Loan,text,9000096047,ananya.mathew.7@example.com,2
+10024004,Vikram D'Souza|Maria Kulkarni,LN10009,2026-09-13,17500.00,APP50009,2026--08-25,3,Education Loan,Text,9000109768,vikram.dsouza.8@example.com,0
+10024004,Sara Rao,LN10010,2026-09-21,18875.00,APP50010,2026-08-28,1,Recreational Vehicle Loan,,9000123489,sara.rao.9@example.com,
+10024005,Nikhil Joseph,LN10011,2026-09-29,hello,APP50011,2026-08-31,2,Auto Loan,Text,,,1
+10024005,Meera Pereira,LN10012,2026-10-07,0.00,APP50001,2026-09-03,3,Personal Loan,Email,9000150931,meera.pereira.11@example.com,1
+10024006,Aditya Nair|Tara Mathew,LN10013,2026-10-15,23000.00,APP50013,2026-09-06,1,Home Improvement Loan,Phone,9000164652,aditya.nair.12@example.com,0
+10024006,Elena Gomes,LN10014,2026-10-23,$24375.00,APP50014,2026-09-09,2,Education Loan,Email,9000178373,elena.gomes.13@example.com,4
+10024007,Daniel Desai,LN10015,2026-08-15,,APP50015,2026-08-01,3,Recreational Vehicle Loan,Text,9000192094,daniel.desai.14@example.com,1
+10024007,Fatima Fernandes,LN10016,2026-08-23,27125.00,APP50016,2026-08-04,1,Auto Loan,Email,9000205815,,1
+10024008,Joel Shah|Maya Pereira,LN10017,2026-08-31,28500.00,APP50017,2026-08-07,2,Personal Loan,Phone,,joel.shah.16@example.com,0
+10024008,Sonia Kumar,LN10018,2026-09-08,29875.00,APP50018,2026-08-10,3,Home Improvement Loan,Text,9000233257,sonia.kumar.17@example.com,2
+10024009,Rahul Rodrigues,LN10019,2026-09-16,31250.00,APP50019,2026-08-13,1,Education Loan,Text,9000246978,rahul.rodrigues.18@example.com,0
+10024009,Sneha Thomas,LN10020,2026-09-24,32625.00,APP50001,2026-08-16,2,Recreational Vehicle Loan,,9000260699,sneha.thomas.19@example.com,0
+10024010,Arjun Menezes|Priya Fernandes,LN10021,2026-10-02,34000.00,APP50021,2026-08-19,3,Auto Loan,Text,9000274420,arjun.menezes.20@example.com,1
+10024010,Kavya Shetty,LN10021,2026-09-05,35375.00,APP50022,2026-08-22,1,Personal Loan,Email,9000288141,kavya.shetty.21@example.com,1
+10024011,Thomas Menon,LN10023,2026-09-13,36750.00,APP50023,2026-08-25,2,Home Improvement Loan,Phone,9000301862,thomas.menon.22@example.com,0
+10024011,Diya Naik,LN10024,2026-09-21,38125.00,APP50024,2026-08-28,3,Education Loan,Email,9000315583,diya.naik.23@example.com,2
+10024012,Ryan Pillai|Sara Thomas,LN10025,2026-09-29,7500.00,APP50025,2026-08-31,1,Recreational Vehicle Loan,Text,9000329304,ryan.pillai.24@example.com,1
+10024012,Maria Kulkarni,LN10026,2026-10-07,8875.00,APP50026,2026-09-03,2,Auto Loan,Email,9000343025,,1
+10024013,Kevin Bhat,LN10027,2026-10-15,10250.00,APP50027,2026-09-06,3,Personal Loan,Phone,,kevin.bhat.26@example.com,0
+10024013,Aisha George,LN10028,2026-10-23,11625.00,APP50028,2026-09-09,1,Home Improvement Loan,Text,9000370467,aisha.george.27@example.com,2
+10024014,Dev Patel|Elena Naik,LN10029,2026-08-15,13000.00,APP50029,2026-08-01,2,Education Loan,Text,9000384188,dev.patel.28@example.com,0
+10024014,Tara Mathew,LN10030,2026-08-23,14375.00,APP50030,2026-08-04,3,Recreational Vehicle Loan,,9000397909,tara.mathew.29@example.com,0
+10024015,Michael D'Souza,LN10031,2026-08-31,15750.00,APP50031,2026-08-07,1,Auto Loan,Text,9000411630,michael.dsouza.30@example.com,1
+10024015,Nina Rao,LN10032,2026-09-08,17125.00,APP50032,2026-08-10,2,Personal Loan,Email,9000425351,nina.rao.31@example.com,1
+10024016,Aarav Joseph|Sonia George,LN10033,2026-09-16,18500.00,APP50033,2026-08-13,3,Home Improvement Loan,Phone,9000439072,aarav.joseph.32@example.com,0
+10024016,Maya Pereira,LN10034,2026-09-24,19875.00,APP50034,2026-08-16,1,Education Loan,Email,9000452793,maya.pereira.33@example.com,2
+10024017,Rohan Nair,LN10021,2026-10-02,21250.00,APP50035,2026-08-19,2,Recreational Vehicle Loan,Text,9000466514,rohan.nair.34@example.com,1
+10024017,Neha Gomes,LN10036,2026-09-05,22625.00,APP50036,2026-08-22,3,Auto Loan,Email,9000480235,,1
+10024018,Ishaan Desai|Kavya Rao,LN10037,2026-09-13,24000.00,APP50037,2026-08-25,1,Personal Loan,Phone,,ishaan.desai.36@example.com,0
+10024018,Priya Fernandes,LN10038,2026-09-21,25375.00,APP50038,2026-08-28,2,Home Improvement Loan,Text,9000507677,priya.fernandes.37@example.com,2
+10024019,Kunal Shah,LN10039,2026-09-29,26750.00,APP50039,2026-08-31,3,Education Loan,Text,9000521398,kunal.shah.38@example.com,0
+10024019,Ananya Kumar,LN10040,2026-10-07,28125.00,APP50040,2026-09-03,1,Recreational Vehicle Loan,,9000535119,ananya.kumar.39@example.com,0
+10024020,Vikram Rodrigues|Maria Gomes,LN10041,2026-10-15,29500.00,APP50041,2026-09-06,2,Auto Loan,Text,9819012345,family.contact@example.com,1
+10024020,Sara Thomas,LN10042,2026-10-23,30875.00,APP50042,2026-09-09,3,Personal Loan,Email,9819012345,family.contact@example.com,1
+10024021,Sara Thomas,LN10043,2026-08-15,32250.00,APP50043,2026-08-01,1,Home Improvement Loan,Email,9819012345,family.contact@example.com,0
+10024021,Meera Shetty,LN10044,2026-08-23,33625.00,APP50044,2026-08-04,2,Education Loan,Email,9819012345,family.contact@example.com,2
+10024022,Aditya Menon|Tara Kumar,LN10045,2026-08-31,35000.00,APP50045,2026-08-07,3,Recreational Vehicle Loan,Text,9000603724,aditya.menon.44@example.com,1
+10024022,Elena Naik,LN10046,2026-09-08,36375.00,APP50046,2026-08-10,1,Auto Loan,Email,9000617445,,1
+10024023,Daniel Pillai,LN10047,2026-09-16,37750.00,APP50047,2026-08-13,2,Personal Loan,Phone,,daniel.pillai.46@example.com,0
+10024023,Fatima Kulkarni,LN10048,2026-09-24,7125.00,APP50048,2026-08-16,3,Home Improvement Loan,Text,9000644887,fatima.kulkarni.47@example.com,2
+10024024,Joel Bhat|Maya Shetty,LN10049,2026-10-02,8500.00,APP50049,2026-08-19,1,Education Loan,Text,9000658608,joel.bhat.48@example.com,0
+10024024,Sonia George,LN10050,2026-09-05,9875.00,APP50050,2026-08-22,2,Recreational Vehicle Loan,,9000672329,sonia.george.49@example.com,0
+10024025,Rahul Patel,LN10051,2026-09-13,11250.00,APP50051,2026-08-25,3,Auto Loan,Text,9000686050,rahul.patel.50@example.com,1
+10024025,Sneha Mathew,LN10052,2026-09-21,12625.00,APP50052,2026-08-28,1,Personal Loan,Email,9000699771,sneha.mathew.51@example.com,1
+10024026,Arjun D'Souza|Priya Kulkarni,LN10053,2026-09-29,14000.00,APP50053,2026-08-31,2,Home Improvement Loan,Phone,9000713492,arjun.dsouza.52@example.com,0
+10024026,Kavya Rao,LN10054,2026-10-07,15375.00,APP50054,2026-09-03,3,Education Loan,Email,9000727213,kavya.rao.53@example.com,2
+10024027,Thomas Joseph,LN10055,2026-10-15,16750.00,APP50055,2026-09-06,1,Recreational Vehicle Loan,Text,9000740934,thomas.joseph.54@example.com,1
+10024027,Diya Pereira,LN10056,2026-10-23,18125.00,APP50056,2026-09-09,2,Auto Loan,Email,9000754655,,1
+10024028,Ryan Nair|Sara Mathew,LN10057,2026-08-15,19500.00,APP50057,2026-08-01,3,Personal Loan,Phone,,ryan.nair.56@example.com,0
+10024028,Maria Gomes,LN10058,2026-08-23,20875.00,APP50058,2026-08-04,1,Home Improvement Loan,Text,9000782097,maria.gomes.57@example.com,2
+10024029,Kevin Desai,LN10059,2026-08-31,22250.00,APP50059,2026-08-07,2,Education Loan,Text,9000795818,kevin.desai.58@example.com,0
+10024029,Aisha Fernandes,LN10060,2026-09-08,23625.00,APP50060,2026-08-10,3,Recreational Vehicle Loan,,9000809539,aisha.fernandes.59@example.com,0
+10024030,Dev Shah|Elena Pereira,LN10061,2026-09-16,25000.00,APP50061,2026-08-13,1,Auto Loan,Text,9000823260,dev.shah.60@example.com,1
+10024030,Tara Kumar,LN10062,2026-09-24,26375.00,APP50062,2026-08-16,2,Personal Loan,Email,9000836981,tara.kumar.61@example.com,1
+10024031,Michael Rodrigues,LN10063,2026-10-02,27750.00,APP50063,2026-08-19,3,Home Improvement Loan,Phone,9000850702,michael.rodrigues.62@example.com,0
+10024031,Nina Thomas,LN10064,2026-09-05,29125.00,APP50064,2026-08-22,1,Education Loan,Email,9000864423,nina.thomas.63@example.com,2
+10024032,Aarav Menezes|Sonia Fernandes,LN10065,2026-09-13,30500.00,APP50065,2026-08-25,2,Recreational Vehicle Loan,Text,9000878144,aarav.menezes.64@example.com,1
+10024032,Maya Shetty,LN10066,2026-09-21,31875.00,APP50066,2026-08-28,3,Auto Loan,Email,9000891865,,1
+10024033,Rohan Menon,LN10067,2026-09-29,33250.00,APP50067,2026-08-31,1,Personal Loan,Phone,,rohan.menon.66@example.com,0
+10024033,Neha Naik,LN10068,2026-10-07,34625.00,APP50068,2026-09-03,2,Home Improvement Loan,Text,9000919307,neha.naik.67@example.com,2
+10024034,Ishaan Pillai|Kavya Thomas,LN10069,2026-10-15,36000.00,APP50069,2026-09-06,3,Education Loan,Text,9000933028,ishaan.pillai.68@example.com,0
+10024034,Priya Kulkarni,LN10070,2026-10-23,37375.00,APP50070,2026-09-09,1,Recreational Vehicle Loan,,9000946749,priya.kulkarni.69@example.com,0
+10024035,Kunal Bhat,LN10071,2026-08-15,6750.00,APP50071,2026-08-01,2,Auto Loan,Text,9000960470,kunal.bhat.70@example.com,1
+10024035,Ananya George,LN10072,2026-08-23,8125.00,APP50072,2026-08-04,3,Personal Loan,Email,9000974191,ananya.george.71@example.com,1
+10024036,Vikram Patel|Maria Naik,LN10073,2026-08-31,9500.00,APP50073,2026-08-07,1,Home Improvement Loan,Phone,9000987912,vikram.patel.72@example.com,0
+10024036,Sara Mathew,LN10074,2026-09-08,10875.00,APP50074,2026-08-10,2,Education Loan,Email,9001001633,sara.mathew.73@example.com,2
+10024037,Nikhil D'Souza,LN10075,2026-09-16,12250.00,APP50075,2026-08-13,3,Recreational Vehicle Loan,Text,9001015354,nikhil.dsouza.74@example.com,1
+10024037,Meera Rao,LN10076,2026-09-24,13625.00,APP50076,2026-08-16,1,Auto Loan,Email,9001029075,,1
+10024038,Aditya Joseph|Tara George,LN10077,2026-10-02,15000.00,APP50077,2026-08-19,2,Personal Loan,Phone,,aditya.joseph.76@example.com,0
+10024038,Elena Pereira,LN10078,2026-09-05,16375.00,APP50078,2026-08-22,3,Home Improvement Loan,Text,9001056517,elena.pereira.77@example.com,2
+10024039,Daniel Nair,LN10079,2026-09-13,17750.00,APP50079,2026-08-25,1,Education Loan,Text,9001070238,daniel.nair.78@example.com,0
+10024039,Fatima Gomes,LN10080,2026-09-21,19125.00,APP50080,2026-08-28,2,Recreational Vehicle Loan,,9001083959,fatima.gomes.79@example.com,0
+10024040,Joel Desai|Maya Rao,LN10081,2026-09-29,20500.00,APP50081,2026-08-31,3,Auto Loan,Text,9001097680,joel.desai.80@example.com,1
+10024040,Sonia Fernandes,LN10082,2026-10-07,21875.00,APP50082,2026-09-03,1,Personal Loan,Email,9001111401,sonia.fernandes.81@example.com,1
+10024041,Rahul Shah,LN10083,2026-10-15,23250.00,APP50083,2026-09-06,2,Home Improvement Loan,Phone,9001125122,rahul.shah.82@example.com,0
+10024041,Sneha Kumar,LN10084,2026-10-23,24625.00,APP50084,2026-09-09,3,Education Loan,Email,9001138843,sneha.kumar.83@example.com,2
+,Arjun Rodrigues|Priya Gomes,LN10085,2026-08-15,26000.00,APP50085,2026-08-01,1,Recreational Vehicle Loan,Text,9001152564,arjun.rodrigues.84@example.com,1
+10024042,Kavya Thomas,LN10086,2026-08-23,27375.00,APP50086,2026-08-04,2,Auto Loan,Email,9001166285,,1
+10024043,Thomas Menezes,LN10087,2026-08-31,28750.00,APP50087,2026-08-07,3,Personal Loan,Phone,,thomas.menezes.86@example.com,0
+10024043,Diya Shetty,LN10088,2026-09-08,30125.00,APP50088,2026-08-10,1,Home Improvement Loan,Text,9001193727,diya.shetty.87@example.com,2
+10024044,Ryan Menon|Sara Kumar,LN10089,2026-09-16,31500.00,APP50089,2026-08-13,2,Education Loan,Text,9001207448,ryan.menon.88@example.com,0
+10024044,Maria Naik,LN10090,2026-09-24,32875.00,APP50090,2026-08-16,3,Recreational Vehicle Loan,,9001221169,maria.naik.89@example.com,0
+10024045,Kevin Pillai,LN10091,2026-10-02,34250.00,APP50091,2026-08-19,1,Auto Loan,Text,9001234890,kevin.pillai.90@example.com,1
+10024045,Aisha Kulkarni,LN10092,2026-09-05,35625.00,APP50092,2026-08-22,2,Personal Loan,Email,9001248611,aisha.kulkarni.91@example.com,1
+10024046,Dev Bhat|Elena Shetty,LN10093,2026-09-13,37000.00,APP50093,2026-08-25,3,Home Improvement Loan,Phone,9001262332,dev.bhat.92@example.com,0
+10024046,Tara George,LN10094,2026-09-21,38375.00,APP50094,2026-08-28,1,Education Loan,Email,9001276053,tara.george.93@example.com,2
+10024047,Michael Patel,LN10095,2026-09-29,7750.00,APP50095,2026-08-31,2,Recreational Vehicle Loan,Text,9001289774,michael.patel.94@example.com,1
+10024047,Nina Mathew,LN10096,2026-10-07,9125.00,APP50096,2026-09-03,3,Auto Loan,Email,9001303495,,1
+10024048,Aarav D'Souza|Sonia Kulkarni,LN10097,2026-10-15,10500.00,APP50097,2026-09-06,1,Personal Loan,Phone,,aarav.dsouza.96@example.com,0
+10024048,Maya Rao,LN10098,2026-10-23,11875.00,APP50098,2026-09-09,2,Home Improvement Loan,Text,9001330937,maya.rao.97@example.com,2
+10024049,Rohan Joseph,LN10099,2026-08-15,13250.00,APP50099,2026-08-01,3,Education Loan,Text,9001344658,rohan.joseph.98@example.com,0
+10024049,Neha Pereira,LN10100,2026-08-23,14625.00,APP50100,2026-08-04,1,Recreational Vehicle Loan,,9001358379,neha.pereira.99@example.com,0
+10024050,Ishaan Nair|Kavya Mathew,LN10101,2026-08-31,16000.00,APP50101,2026-08-07,2,Auto Loan,Text,9001372100,ishaan.nair.100@example.com,1
+10024050,Priya Gomes,LN10102,2026-09-08,17375.00,APP50102,2026-08-10,3,Personal Loan,Email,9001385821,priya.gomes.101@example.com,1
+10024051,Kunal Desai,LN10103,2026-09-16,18750.00,APP50103,2026-08-13,1,Home Improvement Loan,Phone,9001399542,kunal.desai.102@example.com,0
+10024051,Ananya Fernandes,LN10104,2026-09-24,20125.00,APP50104,2026-08-16,2,Education Loan,Email,9001413263,ananya.fernandes.103@example.com,2
+10024052,Vikram Shah|Maria Pereira,LN10105,2026-10-02,21500.00,APP50105,2026-08-19,3,Recreational Vehicle Loan,Text,9001426984,vikram.shah.104@example.com,1

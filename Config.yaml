@@ -1,0 +1,52 @@
+
+# ============================================================
+# FILE PATHS
+# ============================================================
+
+paths:
+  source: Data/Source/LoanAppliationData.csv
+  staging_directory: Data/Staging
+  reports_directory: Data/Reports
+
+# ============================================================
+# DATABASE CONFIGURATION
+# ============================================================
+
+database:
+  driver: "ODBC Driver 17 for SQL Server"
+  server: "localhost\\SQLEXPRESS"
+  name: "PaymentReminders"
+  stored_procedure: "dbo.usp_LoadPaymentReminders"
+
+  trusted_connection: true
+  encrypt: true
+  trust_server_certificate: true
+
+
+# ============================================================
+# LOGGING CONFIGURATION
+# ============================================================
+
+logging:
+  level: INFO
+
+  directories:
+    info: logs
+    error: ErrorLogs
+
+  filename_prefix: batch
+
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(filename)s:%(lineno)d - %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"
+
+
+# ============================================================
+# DATA CONFIGURATION
+# ============================================================
+
+data:
+  staging_file: StagedDataFrame.parquet
+  valid_staging_file: ValidStagedDataFrame.parquet
+  invalid_staging_file: InvalidStagedDataFrame.parquet
+  check_deliverability: False
+  mobile_region: IN

@@ -1,0 +1,65 @@
+from enum import Enum
+
+
+class SourceColumns(Enum):
+    SOURCE_ROW_ID = "SourceRowId"
+    ACCOUNT_NUMBER = "AccountNumber"
+    NAMES = "Names"
+    LOAN_ID = "LoanId"
+    DUE_DATE = "DueDate"
+    PAYMENT_AMOUNT = "PaymentAmount"
+    APPLICATION_ID = "ApplicationId"
+    OPEN_DATE = "OpenDate"
+    TEMPLATE_ID = "TemplateId"
+    LOAN_DESCRIPTION = "LoanDescription"
+    METHOD_OF_CONTACT = "MethodOfContact"
+    MOBILE = "Mobile"
+    EMAIL = "Email"
+    TEXT_OPT_STATUS = "TextOptStatus"
+
+
+class StagingColumns(Enum):
+    SOURCE_ROW_ID = "SourceRowId"
+    ACCOUNT_NUMBER = "AccountNumber"
+    LOAN_ID = "LoanId"
+    APPLICATION_ID = "ApplicationId"
+    MAIN_NAME = "MainName"
+    CO_BORROWER_NAME = "CoBorrowerName"
+    LOAN_DESCRIPTION = "LoanDescription"
+    PAYMENT_AMOUNT = "PaymentAmount"
+    OPEN_DATE = "OpenDate"
+    DUE_DATE = "DueDate"
+    TEMPLATE_ID = "TemplateId"
+    METHOD_OF_CONTACT = "MethodOfContact"
+    TEXT_OPT_STATUS = "TextOptStatus"
+    EMAIL = "Email"
+    MOBILE = "Mobile"
+
+
+class ValidationColumns(Enum):
+    VALIDATION_STATUS = "ValidationStatus"
+    REMINDER_BODY = "ReminderBody"
+    RECIPIENT_EMAIL = "RecipientEmail"
+    RECIPIENT_MOBILE = "RecipientMobile"
+    CONTACT_METHOD_USED = "ContactMethodUsed"
+
+class TransformedColumns(Enum):
+    SOURCE_ROW_ID = "SourceRowId"
+    ACCOUNT_NUMBER = "AccountNumber"
+    LOAN_ID = "LoanId"
+    APPLICATION_ID = "ApplicationId"
+    PAYMENT_AMOUNT = "PaymentAmount"
+    LOAN_DESCRIPTION = "LoanDescription"
+    OPEN_DATE = "OpenDate"
+    MAIN_NAME = "MainName"
+    CO_BORROWER_NAME = "CoBorrowerName"
+    EMAIL = "Email"
+    MOBILE = "Mobile"
+    TEXT_OPT_STATUS = "TextOptStatus"
+    METHOD_OF_CONTACT = "MethodOfContact"
+    TEMPLATE_ID = "TemplateId"
+    DUE_DATE = "DueDate"
+    REMINDER_BODY = "ReminderBody"
+    CONTACT_METHOD_USED = "ContactMethodUsed"
+    RECIPIENT_EMAIL = "RecipientEmail"
+    RECIPIENT_MOBILE = "RecipientMobile"
